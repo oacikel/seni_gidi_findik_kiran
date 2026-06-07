@@ -1,0 +1,33 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 3rem 2rem;
+}
+
+.skeleton {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.skeletonImage {
+  aspect-ratio: 3 / 4;
+  background-color: var(--color-surface);
+  animation: pulse 1.4s ease-in-out infinite;
+}
+
+.skeletonLine {
+  height: 0.875rem;
+  background-color: var(--color-surface);
+  animation: pulse 1.4s ease-in-out infinite;
+  border-radius: 2px;
+}
+
+.skeletonLine.short {
+  width: 40%;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.45; }
+}

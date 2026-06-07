@@ -1,0 +1,62 @@
+/* ─── Design tokens ────────────────────────────────────────────────────────
+   Edit this block to retheme the entire site.
+   ─────────────────────────────────────────────────────────────────────── */
+:root {
+  /* Palette */
+  --color-bg:          #F0EBE0;   /* warm parchment */
+  --color-surface:     #E8E2F5;   /* pale lavender-blue — cards, hover states */
+  --color-fg:          #1C2B4A;   /* deep navy — all body text */
+  --color-fg-muted:    #5C6B8A;   /* blue-grey — secondary text, captions */
+  --color-accent:      #2F6BC7;   /* brand cobalt blue */
+  --color-accent-soft: #C4D5EF;   /* pale blue — badges, borders, tints */
+  --color-line:        rgba(28, 43, 74, 0.1); /* dividers */
+
+  /* Hero gradient end-color (navy instead of black) */
+  --color-hero-end:    rgba(15, 25, 55, 0.75);
+
+  /* Typography */
+  --font-sans:   'Inter Variable', 'Inter', system-ui, sans-serif;
+
+  /* Misc */
+  --radius:      4px;
+  --space:       8px;
+}
+
+/* ─── Reset ─────────────────────────────────────────────────────────────── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-bg);
+  color: var(--color-fg);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.5;
+}
+
+img,
+video {
+  display: block;
+  max-width: 100%;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+a {
+  color: inherit;
+}
